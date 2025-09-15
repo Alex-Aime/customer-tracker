@@ -18,13 +18,13 @@ console.log("\n Removed Customer:",`${removedCus.name}: ${removedCus.email}| ${r
 
 console.log("----Updated Customer Info----")
 const updateCus = customers.find(e => e.email === "reallover1995@gmail.com")
-console.log(updateCus)
 if (updateCus) {
     updateCus.email = "lover1995@gmail.com"
     console.log(`\nUpdated Email\nWas reallover1995@gmail.com\nNow ${updateCus.email}`)
 }
 customers[1].purchases.push(" Gator Fur")
 console.log(`Added Customer purchase: Gator Fur\nWas "Lighter, Newports"`)
+console.log(customers[1].purchases)
 
 // displays the finale customer information
 console.log("-----Finale Information-----")
